@@ -11,6 +11,7 @@ This repository is aimed to provide beginners with a starting point in their pro
 * [Darkbasic](D/Darkbasic.dbpro)
 * [Elixir](E/Elixir.ex)
 * [F#](F/F%23.fs)
+* [Gdscript](G/Gdscript.gd)
 * [Go](G/Go.go)
 * [Groovy](G/Groovy.groovy)
 * [Haskell](H/Haskell.hs)
